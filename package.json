@@ -1,0 +1,21 @@
+{
+  "name": "mailer",
+  "version": "1.0.0",
+  "main": "sendEmail.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node run ",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AngadDograDesri/Mailer.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AngadDograDesri/Mailer/issues"
+  },
+  "homepage": "https://github.com/AngadDograDesri/Mailer#readme",
+  "description": ""
+}
