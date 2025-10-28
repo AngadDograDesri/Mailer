@@ -1,4 +1,4 @@
-import nodedmailer from "nodemailer";
+import nodemailer from "nodemailer";
 
 async function sendEmail(){
     const transporter = nodedmailer.createTransport({
